@@ -16,12 +16,12 @@ Cue - short for MrCai's Vue - is a light-weight MVVM framework. Features include
 
 ## TOC
 
-- [Getting Started]()
+- [Creating an application]()
 - [Template Syntax]()
 - [Attribute Bindings]()
 - [Event Handling]()
 - [Form Bindings]()
 
 <p align="right">
-  <a href="#">Next: Getting started 》</a>
+  <a href="#">Next: Creating an application 》</a>
 </p>
