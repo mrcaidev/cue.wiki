@@ -19,3 +19,10 @@ data: {
 <!-- Compile result -->
 <p id="greeting" class="talk">Hello world</p>
 ```
+
+Shorthand syntax:
+
+```HTML
+<!-- index.html -->
+<p :id="identity" :class="category">Hello world</p>
+```
