@@ -1,10 +1,10 @@
-## Build tools are required
+## Build tools
 
 Cue needs the assistance of a certain build tool to function properly, but that knowledge is not required to get you started. In this documentation, we will set up a Cue app with Vite, which is the recommended solution.
 
 [The example in our repo](https://github.com/mrcaidev/cue/tree/master/example) is built upon Vite. You can take a quick look at its code, or [see a live demo](https://stackblitz.com/edit/vitejs-vite-ssa9zh) on StackBlitz.
 
-## Set up
+## Scaffolding
 
 To set up a Cue app with Vite, run the following command:
 
@@ -23,6 +23,8 @@ Now you should be prompted for a series of questions, which help you scaffold th
 ? Select a framework: vanilla
 ? Select a variant: vanilla-ts    # vanilla (js) is certainly supported.
 ```
+
+## Cue Installation
 
 Open the directory with your favourite code editor. Run the following command to install `@mrcaidev/cue`:
 
