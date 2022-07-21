@@ -76,5 +76,5 @@ And you should see a button in the middle of the screen, which can toggle betwee
 This is our first Cue app!
 
 <p align="right">
-  <a href="#">Next: Template Syntax 》</a>
+  <a href="https://github.com/mrcaidev/cue/wiki/Mustache-Text">Next: Mustache Text 》</a>
 </p>
