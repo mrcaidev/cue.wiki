@@ -46,7 +46,25 @@ cue-example
 └── tsconfig.json
 ```
 
-Now, a Cue app has been set up. In the next part, we will actually create a Cue app, and see it come into work.
+## App Structure
+
+Basically, Cue is composed of HTML, CSS and JS. (Sound pretty primitive!)
+
+### HTML
+
+Different from [React's JSX syntax](https://reactjs.org/docs/introducing-jsx.html), or [Vue's SFC syntax](https://vuejs.org/guide/introduction.html#single-file-components), Cue uses vanilla HTML, just like the time before React.
+
+In HTML, however, some additional features are made possible by Cue, like template syntax and directives, which will soon be covered later.
+
+### CSS
+
+Cue has nothing to do with styling, nor does it care about what kind of CSS you write. Sass, Less, Tailwind... You can choose whichever you like, as long as it's supported by the build tool (here Vite) - or bundling tool, specifically speaking.
+
+However, this also means you have to deal with the loader yourself. Cue will not handle it automatically for you.
+
+### JS
+
+JavaScript (or TypeScript) files are where the real magic happens. Here we will use `createApp` API to breathe life into HTML, which we'll see in the next part.
 
 <p align="right">
   <a href="#">Next: Creating an Application 》</a>
