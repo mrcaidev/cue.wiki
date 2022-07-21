@@ -67,5 +67,5 @@ However, this also means you have to deal with the loader yourself. Cue will not
 JavaScript (or TypeScript) files are where the real magic happens. Here we will use `createApp` API to breathe life into HTML, which we'll see in the next part.
 
 <p align="right">
-  <a href="#">Next: Creating an Application 》</a>
+  <a href="https://github.com/mrcaidev/cue/wiki/Creating-an-Application">Next: Creating an Application 》</a>
 </p>
