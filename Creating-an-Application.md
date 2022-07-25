@@ -12,9 +12,9 @@ Paste the code below into our `index.html` file.
 ...
 ```
 
-This file looks like HTML in every way, except the strange `:` and `@` in attributes, and the misterious `{{}}` in text content. They are called directives and mustache text, which will be further discussed later.
+This file looks like HTML in every way, except the weird `:` and `@` attribute, and the mysterious `{{}}` in text content. They are called directives and mustache text, which will be further discussed later.
 
-For now, we only need to know that they work as a signal for Cue to replace them with real data. For example, Cue will replace `:class="status"` with `class="danger"`, if our script assigns `"danger"` to variable `status`. And `{{ message }}` will be replaced with `Hello world`, if our script assigns `"Hello world"` to variable `message`.
+For now, we only need to know that they work as a signal for Cue to replace them with real data. For example, if our script has assigned `"danger"` to variable `status`, Cue will replace `:class="status"` with `class="danger"`. And if our script has assigned `"Hello world"` to variable `message`, `{{ message }}` will be replaced with `Hello world`.
 
 Better still, the HTML will automatically sync with the data, which means the HTML changes whenever the data changes.
 
@@ -49,7 +49,7 @@ createApp({
 
 The `root` field specifies the root element of our app. All child nodes of this element will be compiled and served by Cue.
 
-It can be any string that `document.querySelector` can receive, like "#app", ".root". If the root element is not found, an error will be thrown.
+It can be any string that `document.querySelector` can receive, like `#app` or `.root`. If the root element is not found, an error will be thrown.
 
 ### Data
 
@@ -57,7 +57,7 @@ It can be any string that `document.querySelector` can receive, like "#app", ".r
 
 In `data` field, we can assign values to variables. These variables can find their places in HTML, and keep in sync with it.
 
-In the last section we have seen examples like `:class="status"`. At compile time, Cue will associate this "status" with the "status" in `data` field, so the element's class name becomes "normal", rather than the plain text string "status". Identically, the text content in HTML will no longer be "{{ message }}", but "hello" instead.
+In the last section, we have seen examples like `:class="status"`. At compile time, Cue will associate this "status" with the `status` in `data` field, so the element's class name becomes `normal`, rather than the plain text string `status`. Identically, the text content in HTML will no longer be `{{ message }}`, but `hello` instead.
 
 ### Methods
 
