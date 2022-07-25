@@ -1,9 +1,10 @@
-**Welcome to Cue Wiki!**
-
-## TOC
+## Guide
 
 - [Quick Start](https://github.com/mrcaidev/cue/wiki/Quick-Start)
 - [Creating an Application](https://github.com/mrcaidev/cue/wiki/Creating-an-Application)
+
+## API Documentation
+
 - [Mustache Text](https://github.com/mrcaidev/cue/wiki/Mustache-Text)
 - [Attribute Bindings](https://github.com/mrcaidev/cue/wiki/Attribute-Bindings)
 - [Event Handling](https://github.com/mrcaidev/cue/wiki/Event-Handling)
